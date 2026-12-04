@@ -1,6 +1,6 @@
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+NikkoAvardes;Software+Engineering+Student;Building+Scalable+Solutions;C+%7C+Python+%7C+Fullstack+%7C+DevOps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Nicolai+(NikkoAvardes);Full-Stack+Developer;Ex+Foreign+Legion+Combat+Engineer+%26+Paramedic;C+%7C+Python+%7C+TypeScript+%7C+React+%7C+Docker" alt="Typing SVG" />
   </a>
 </h1>
 
@@ -20,18 +20,11 @@
   <img src="https://komarev.com/ghpvc/?username=NikkoAvardes&color=blue&style=flat" alt="Profile views"/>
 </p>
 
-<br>
-
 <p align="center">
-  <strong>Full-Stack Developer</strong> • Building with <code>C</code>, <code>React</code>, <code>Python</code>, and <code>JavaScript</code>
+  <strong>Full-Stack Developer</strong> · Holberton School (RNCP Level 5) · Côte d'Azur, France<br>
+  5 years in the French Foreign Legion (combat engineer, team leader) and trained paramedic.<br>
+  I bring field discipline to code: low-level C and Linux, then full-stack web.
 </p>
-
-<p align="center">
-  From low-level system programming to fullstack development.<br>
-  Understanding how code works under the hood—from memory management to modern web architectures.
-</p>
-
-<br>
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
@@ -39,17 +32,13 @@
 
 <div align="center">
 
-**🎯 From System Internals to Web Architectures**
-
-`Memory Allocation` → `Process Management` → `API Design` → `Container Orchestration`
+`Memory Management` → `Processes & Syscalls` → `API Design` → `Containers`
 
 </div>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Code%20•%20Learn%20•%20Build&fontSize=30&fontColor=fff&animation=twinkling" width="100%"/>
 </p>
-
----
 
 ---
 
@@ -66,7 +55,6 @@
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://en.wikipedia.org/wiki/Linux)
 [![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
 
-**Building from the ground up**  
 *Memory • Processes • Systems*
 
 </td>
@@ -77,26 +65,25 @@
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://en.wikipedia.org/wiki/Python_(programming_language))
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://en.wikipedia.org/wiki/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://en.wikipedia.org/wiki/Node.js)
 [![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://en.wikipedia.org/wiki/React_(JavaScript_library))
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://en.wikipedia.org/wiki/HTML5)
 
-**Creating scalable solutions**  
 *Frontend • Backend • API*
 
 </td>
 <td align="center" width="33%" valign="top">
 
-### 🚀 DevOps & Data
+### 🚀 Tools & Data
 <br>
 
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://en.wikipedia.org/wiki/Docker_(software))
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://en.wikipedia.org/wiki/MySQL)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://en.wikipedia.org/wiki/Git)
 [![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://en.wikipedia.org/wiki/Visual_Studio_Code)
 
-**Deploying with confidence**  
-*Containers • Databases • CI/CD*
+*Containers • Databases • Version control*
 
 </td>
 </tr>
@@ -109,70 +96,83 @@
 <table width="100%">
 <tr>
 <td colspan="2" valign="top">
-👥 Prestau • Food Service Marketplace
+
+### 👥 Prestau · Food Service Marketplace
 **Full-Stack Team Project**
 
-Co-developed a mobile marketplace connecting restaurants with temporary staff. Built a complete hiring ecosystem—from job posting and application management to interactive availability calendars and mutual rating systems.
+Mobile marketplace connecting restaurants with temporary staff: job posting, applications, availability calendars, mutual ratings.
 
-* **Key Features:** Advanced city search (Geo API), secure JWT authentication (Access/Refresh), and real-time mission status tracking.
-* **Technical Impact:** Engineered a complex **MCD** with **Prisma** (7 tables, cascade logic) and implemented **RBAC** (Role-Based Access Control) for secure data isolation.
+**My contribution:** <!-- TODO: write precisely what YOU built -->
+
+* **Features:** city search (Geo API), JWT authentication (access/refresh), real-time mission status.
+* **Data & security:** MCD with **Prisma** (7 tables, cascade logic), **RBAC** for data isolation.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
-### 🖥️ Simple Shell
-**Custom Unix Shell Implementation**
-
-Developed a command-line interpreter that replicates the functionality of the Unix shell (`sh`). Handles memory management, system calls, and process execution.
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Syscalls](https://img.shields.io/badge/Syscalls-black?style=flat-square)
-![Memory](https://img.shields.io/badge/Memory_Mgmt-gray?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏠 HBnB
-**Full-Stack AirBnB Clone**
-
-A complete AirBnB replica with REST API, authentication, file/DB storage engines, and a dynamic frontend interface.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML/CSS](https://img.shields.io/badge/HTML/CSS-E34F26?style=flat-square&logo=html5&logoColor=white)
-
+🔗 [Repository](https://github.com/NikkoAvardes/REPLACE_ME)
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
 ### 🎮 SyntaxHorror
-**🏆 Hackathon Winner** • **Interactive 3D Experience**
+**🏆 Hackathon Winner** · Interactive 3D Experience
 
-Created a 3D horror game featuring our campus environment, developed for the Halloween event.
+3D horror game set in our campus, built for the Halloween event.
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
+🔗 [Repository](https://github.com/NikkoAvardes/REPLACE_ME) · [Play](REPLACE_ME)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏠 HBnB
+**AirBnB Clone**
+
+REST API, authentication, file/DB storage engines, web frontend.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![HTML/CSS](https://img.shields.io/badge/HTML/CSS-E34F26?style=flat-square&logo=html5&logoColor=white)
+
+🔗 [Repository](https://github.com/NikkoAvardes/REPLACE_ME)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🖥️ Simple Shell
+**Unix Shell in C**
+
+Command-line interpreter: process creation, system calls, manual memory management.
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Syscalls](https://img.shields.io/badge/Syscalls-black?style=flat-square)
+![Memory](https://img.shields.io/badge/Memory_Mgmt-gray?style=flat-square)
+
+🔗 [Repository](https://github.com/NikkoAvardes/REPLACE_ME)
+
 </td>
 <td width="50%" valign="top">
 
 ### 🐳 Softy Pinko Docker
-**Automated Deployment Pipeline**
+**Containerized Deployment**
 
-Containerized deployment system for web applications ensuring consistency across development, staging, and production environments.
+Web application containerized and served through Nginx with scripted setup.
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+
+🔗 [Repository](https://github.com/NikkoAvardes/REPLACE_ME)
 
 </td>
 </tr>
@@ -183,27 +183,16 @@ Containerized deployment system for web applications ensuring consistency across
 <h3 align="left">📊 Coding Activity</h3>
 
 <!--START_SECTION:waka-->
-
-```txt
-From: 23 October 2026 - To: 30 October 2026
-
-Total Time: 0 secs
-
-No activity tracked
-```
-
 <!--END_SECTION:waka-->
 
 <p align="center">
 <a href="https://github.com/NikkoAvardes">
-  <img src="https://github-readme-stats-jade-sigma-82.vercel.app//api?username=NikkoAvardes&show_icons=true&theme=gotham&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-jade-sigma-82.vercel.app/api?username=NikkoAvardes&show_icons=true&theme=gotham&hide_border=true" alt="GitHub Stats" />
 </a>
 <a href="https://github.com/NikkoAvardes">
-  <img src="https://github-readme-stats-jade-sigma-82.vercel.app//api/top-langs/?username=NikkoAvardes&layout=compact&theme=gotham&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats-jade-sigma-82.vercel.app/api/top-langs/?username=NikkoAvardes&layout=compact&theme=gotham&hide_border=true" alt="Top Languages" />
 </a>
 </p>
-
-<br>
 
 <p align="center">
   <b>Interested in collaboration?</b><br>
